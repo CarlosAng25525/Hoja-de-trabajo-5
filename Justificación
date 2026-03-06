@@ -1,0 +1,15 @@
+Después de analizar las gráficas obtenidas para los distintos escenarios (intervalos de llegada 10, 5 y 1; diferentes cantidades de procesos; y modificaciones en RAM y CPU), se observó lo siguiente:
+
+Cuando el intervalo de llegada disminuye (mayor carga de trabajo), el tiempo promedio en el sistema aumenta considerablemente. Esto indica que el sistema comienza a saturarse principalmente por la competencia por el CPU.
+
+Al incrementar la memoria RAM a 200, se observa una ligera mejora en el tiempo promedio, especialmente cuando hay muchos procesos. Sin embargo, la mejora no es tan significativa, lo que indica que la memoria no es el principal cuello de botella del sistema.
+
+Cuando se incrementa la velocidad del CPU (6 instrucciones por unidad de tiempo), el tiempo promedio disminuye de forma más notable que al aumentar la RAM. Esto demuestra que el CPU tiene un impacto más fuerte en el rendimiento general.
+
+Finalmente, al utilizar 2 procesadores, la reducción del tiempo promedio es aún más significativa, especialmente cuando el número de procesos es alto y el intervalo de llegada es pequeño (mayor carga). Esto se debe a que el procesamiento paralelo reduce considerablemente el tiempo de espera en la cola del CPU.
+
+La mejor estrategia para reducir el tiempo promedio de ejecución de los procesos es utilizar dos procesadores, ya que ofrece la mayor reducción en los tiempos promedio bajo condiciones de alta carga.
+
+En segundo lugar, mejorar la velocidad del CPU también resulta una estrategia efectiva.
+
+El aumento de memoria RAM mejora el rendimiento, pero no es la solución más eficiente cuando el principal cuello de botella es el CPU.
